@@ -1,0 +1,140 @@
+@media (max-width:576px) {
+    .container {
+        width: 100%;
+        padding: 0 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header__btns {
+        display: none;
+    }
+
+    .header__navigation ul {
+        display: none;
+    }
+
+    .header__content {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .header__title p {
+        display: none;
+    }
+
+    .header__title h1 {
+        font-size: 24px;
+        font-weight: 700;
+        max-width: 305px;
+        width: 100%;
+
+    }
+
+    .header__icons img {
+        display: none;
+    }
+
+    .header__icons {
+        display: flex;
+        justify-content: center;
+    }
+
+    .header__title span {
+        font-size: 36px;
+        font-weight: 700;
+
+    }
+
+    .header__call {
+        display: none;
+    }
+
+    .header__message {
+        display: none;
+    }
+
+    .header__line {
+        display: none;
+    }
+
+    .header__text {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .header__text h2 {
+        display: none;
+    }
+
+    .header__text {
+        max-width: 230px;
+    }
+
+    .about-hydra-vr {
+        display: flex;
+        flex-direction: column;
+
+
+    }
+
+    .intro-section {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about-hydra-vr_intr {
+        display: none;
+    }
+
+    .intro-section h2 {
+        display: none;
+    }
+
+    .intro-title p {
+        font-size: 12px;
+        max-width: 352px;
+        width: 100%;
+        line-height: 100%;
+    }
+
+    .intro-title {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hydra-vr__why {
+        width: 500px;
+        overflow-x: auto;
+    }
+
+    /* .hydra-vr-card{
+        display: none;
+
+    } */
+    .hydra-vr-cards {
+        overflow-x: auto;
+    }
+
+    .hydra-circles {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .circle-title {
+        display: flex;
+        align-items: center;
+    }
+
+    .circle-title p {
+        max-width: 187px;
+        width: 100%;
+        font-size: 24px;
+        font-family: 700;
+    }
+}

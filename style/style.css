@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1272px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+body {
+    background: #3A3456F2;
+    font-family: "Montserrat", sans-serif;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+}
+
+.header__navigation ul {
+    display: flex;
+    gap: 41px;
+}
+
+.header__navigation ul li a {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.header__btns {
+    display: flex;
+    gap: 38px;
+}
+
+.join__btn {
+    border-radius: 40px;
+    border: 1px solid #fff;
+    padding: 17px 35px;
+    background: none;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 100%;
+    transition: .3s;
+}
+
+.join__btn:hover {
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+    color: #343045;
+    border: none;
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 140px;
+    align-items: center;
+}
+
+.header__title h1 {
+    max-width: 520px;
+    width: 100%;
+    color: #fff;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 100%;
+    margin-bottom: 36px;
+}
+
+.header__title h1 span {
+    color: #C0B7E8;
+}
+
+.header__title p {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    max-width: 450px;
+    width: 100%;
+    letter-spacing: 0%;
+}
+
+.header__icons {
+    display: flex;
+    align-items: center;
+
+    margin-top: 66px;
+}
+
+.header__icons button {
+    border-radius: 40px;
+    border: none;
+    padding: 17px 35px;
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+    color: #343045;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 100%;
+
+}
+
+.header__join {
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 90px;
+    background: radial-gradient(50% 2900.76% at 50% 53.89%, rgba(58, 52, 86, 0.95) 0%, #211E2E 100%);
+    padding: 15px 30px;
+}
+
+.header__visit {
+    display: flex;
+    align-items: center;
+}
+
+.header__line {
+    width: 2px;
+    height: 116px;
+    background: #C0B7E854;
+}
+
+.header__call {
+    display: flex;
+    align-items: center;
+}
+
+.header__message {
+    display: flex;
+    align-items: center;
+}
+
+.header__text h2 {
+    color: #ffff;
+}
+
+.header__text p {
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.about-hydra-vr {
+    margin-top: 90px;
+}
+
+.about-hydra-vr_intr {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-top: 111px;
+}
+
+.about-hydra-vr_intr h2 {
+    max-width: 290px;
+    width: 100%;
+    font-size: 36px;
+    color: #FFFF;
+    font-weight: 300;
+}
+
+.about-hydra-vr_intr h2 span {
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.about-hydra-vr_intr p {
+    max-width: 652px;
+    width: 100%;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.about-hydra-vr-image {
+    position: absolute;
+    bottom: -30px;
+    left: 270px;
+}
+
+.intro-section {
+    display: flex;
+    gap: 118px;
+    margin-top: 100px;
+    align-items: center;
+}
+
+.intro-title h2 {
+    max-width: 200px;
+    width: 100%;
+    font-size: 36px;
+    color: #FFFF;
+    font-weight: 300;
+    margin-bottom: 42px;
+}
+
+.intro-title h2 span {
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.intro-title p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffff;
+    max-width: 630px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.intro-title button {
+    color: #343045;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+    border: none;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 100%;
+    padding: 15px 40px;
+}
+
+.hydra-vr-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 102px;
+}
+
+.hydra-vr-card {
+    max-width: 310px;
+    width: 100%;
+    background: radial-gradient(50% 50% at 50% 50%, #433D60 0%, #211E2E 100%);
+    height: 511px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 40px;
+}
+
+.hydra-vr-card img {
+    border-radius: 50%;
+    width: 190px;
+    -webkit-box-shadow: 4px 5px 8px 25px #0E0E0E52;
+    -moz-box-shadow: 4px 5px 8px 25px #0E0E0E52;
+    box-shadow: 4px 5px 8px 25px#0E0E0E52;
+}
+
+.hydra-vr-card h3 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #C0B7E854;
+    padding-bottom: 18px;
+}
+
+.hydra-vr-card p {
+    max-width: 250px;
+    width: 100%;
+    color: #FFF;
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 35px;
+}
+
+.hydra-vr-card button {
+    color: #343045;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+    border: none;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 100%;
+    padding: 15px 40px;
+}
+
+.hydra-circle h3 {
+    background: linear-gradient(251.27deg, #C0B7E8 12.87%, #8176AF 89.33%);
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 64px;
+    font-weight: 700;
+    color: #343045;
+    -webkit-box-shadow: 0px 0px 8px 27px#0D0D0D52;
+    -moz-box-shadow: 0px 0px 8px 27px #0D0D0D52;
+    box-shadow: 0px 0px 8px 27px #0D0D0D52;
+}
+
+.hydra-circle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hydra-circles {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 140px;
+}
+
+
+.hydra-joins{
+ width: 1275px;
+    height: 1008px;
+    border-radius: 100px;
+    background: radial-gradient(50% 50% at 50% 50%, #403A5F 0%, #211E2E 100%);
+    margin-top: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.join-gidra h3 {
+    color: #ffff;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+
+}
+.hydra-join__title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.line-gidra {
+    width: 415px;
+    height: 2px;
+    background: linear-gradient(270deg, #343045 0%, #C0B7E8 34.9%, #8176AF 68.75%, #343045 100%);
+    margin-bottom: 20px;
+}
+
+.join-gidra p {
+    font-size: 36px;
+    font-weight: 300;
+    color: #FFFF;
+    margin-bottom: 65px;
+    margin-left: 20px;
+}
+
+.first-inputs input {
+    width: 524px;
+    height: 72px;
+    border-radius: 40px;
+    color: #FFF;
+    background: radial-gradient(50% 50% at 50% 50%, #403A5F 0%, #211E2E 100%);
+    border: 2px solid #fff;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 80px;
+    margin-bottom: 40px;
+    text-align: start;
+    padding-left: 30px;
+
+
+
+}
+
+.second-inputs input {
+    width: 1140px;
+    height: 72px;
+    border-radius: 40px;
+    color: #FFF;
+    background: radial-gradient(50% 50% at 50% 50%, #403A5F 0%, #211E2E 100%);
+    border: 2px solid #fff;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 80px;
+    margin-bottom: 40px;
+    text-align: start;
+    padding-left: 30px;
+}
+
+.third-third input {
+    width: 1140px;
+    height: 210px;
+    border-radius: 40px;
+    color: #FFF;
+    background: radial-gradient(50% 50% at 50% 50%, #403A5F 0%, #211E2E 100%);
+    border: 2px solid #fff;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 80px;
+    margin-bottom: 40px;
+    text-align: start;
+    padding-left: 10px;
+}
+
+.gidra-button {
+    width: 214px;
+    height: 48px;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+    color: rgba(52, 48, 69, 1);
+    font-size: 12px;
+    font-weight: 800;
+    border: none;
+    margin-left: 80px;
+
+}
